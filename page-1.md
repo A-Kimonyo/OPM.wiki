@@ -17,7 +17,7 @@
 <ol>
 <li>Shear Plate</li>
 <li>Olympus Cubes</li>
-<li>Get dichroic if needed</li>
+<li>Get a dichroic if needed</li>
 <li>Reflective beam expander</li></ol>
 <p><br /></p>
 <p>Timeharp delays</p>
